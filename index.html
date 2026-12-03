@@ -36,8 +36,9 @@
   .promo img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
   .promo b { display: block; font-size: 1.1em; color: #ffd65a; }
   .promo span.sub { color: var(--muted); font-size: .92em; }
-  .promo .cta { margin-left: auto; flex: none; padding: 10px 18px; border-radius: 10px; background: linear-gradient(180deg, #ffd65a, #f0a21a); color: #2a1600; font-weight: 700; text-decoration: none; white-space: nowrap; }
-  @media (max-width: 520px) { .game { flex-direction: column; } .promo { flex-wrap: wrap; } .promo .cta { margin-left: 0; width: 100%; text-align: center; } }
+  .promo .ctas { margin-left: auto; flex: none; display: flex; flex-direction: column; gap: 8px; }
+  .promo .cta { padding: 10px 18px; border-radius: 10px; background: linear-gradient(180deg, #ffd65a, #f0a21a); color: #2a1600; font-weight: 700; text-decoration: none; white-space: nowrap; text-align: center; }
+  @media (max-width: 520px) { .game { flex-direction: column; } .promo { flex-wrap: wrap; } .promo .ctas { margin-left: 0; width: 100%; } .promo .cta { width: 100%; box-sizing: border-box; } }
   html[lang="en"] [data-lang="tr"], html[lang="tr"] [data-lang="en"] { display: none !important; }
 </style>
 <script>
@@ -73,12 +74,15 @@
   <div class="promo">
     <a href="https://play.google.com/store/apps/details?id=com.fizzlegames.laststandwarsurvivor"><img src="img/laststand.jpg" alt="War Survivor Last Stand"></a>
     <div>
-      <b data-lang="en">War Survivor Last Stand – Pre-registration is open!</b>
-      <b data-lang="tr">War Survivor Last Stand – Ön kayıt başladı!</b>
-      <span class="sub" data-lang="en">Pre-register on Google Play and get 3,000 Gold when the game launches.</span>
-      <span class="sub" data-lang="tr">Google Play'de ön kayıt yaptır, oyun çıktığında 3.000 Altın senin.</span>
+      <b data-lang="en">War Survivor Last Stand – Out now!</b>
+      <b data-lang="tr">War Survivor Last Stand – Çıktı!</b>
+      <span class="sub" data-lang="en">Free on Google Play and the App Store. Everyone who pre-registered gets 3,000 Gold.</span>
+      <span class="sub" data-lang="tr">Google Play ve App Store'da ücretsiz. Ön kayıt yaptıran herkese 3.000 Altın hediye.</span>
     </div>
-    <a class="cta" href="https://play.google.com/store/apps/details?id=com.fizzlegames.laststandwarsurvivor"><span data-lang="en">Pre-register – 3,000 Gold</span><span data-lang="tr">Ön Kayıt Ol – 3.000 Altın</span></a>
+    <div class="ctas">
+      <a class="cta" href="https://play.google.com/store/apps/details?id=com.fizzlegames.laststandwarsurvivor"><span data-lang="en">Google Play – Play free</span><span data-lang="tr">Google Play – Ücretsiz Oyna</span></a>
+      <a class="cta" href="https://apps.apple.com/app/id6830834082"><span data-lang="en">App Store – Play free</span><span data-lang="tr">App Store – Ücretsiz Oyna</span></a>
+    </div>
   </div>
 
   <div class="games">
@@ -118,10 +122,8 @@
         <p data-lang="en">Endless monster waves, mighty bosses, one last hero. Choose from 4 heroes, fight across 7 maps and make your last stand.</p>
         <p data-lang="tr">Sonsuz canavar dalgaları, güçlü patronlar, tek bir kahraman. 4 kahramandan birini seç, 7 haritada savaş ve son savaşını ver.</p>
         <div class="links">
-          <a class="prereg" href="https://play.google.com/store/apps/details?id=com.fizzlegames.laststandwarsurvivor"><span data-lang="en">Pre-register – 3,000 Gold</span><span data-lang="tr">Ön Kayıt Ol – 3.000 Altın</span></a>
+          <a class="store" href="https://apps.apple.com/app/id6830834082">App Store</a>
           <a class="store" href="https://play.google.com/store/apps/details?id=com.fizzlegames.laststandwarsurvivor">Google Play</a>
-          <span class="soon" data-lang="en">App Store – coming soon</span>
-          <span class="soon" data-lang="tr">App Store – yakında</span>
           <a href="war-survivor-last-stand/privacy/"><span data-lang="en">Privacy Policy</span><span data-lang="tr">Gizlilik Politikası</span></a>
         </div>
       </div>
