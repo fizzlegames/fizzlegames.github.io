@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Homestead Siege</title>
+<meta name="description" content="Privacy Policy for Homestead Siege by Fizzle Games.">
+<link rel="icon" type="image/jpeg" href="../../img/homestead.jpg">
+<link rel="apple-touch-icon" href="../../img/homestead.jpg">
+<style>
+  :root { --bg: #14100c; --card: #1f1913; --text: #f3ece2; --muted: #b3a593; --accent: #f08a24; --line: #3a2f24; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; line-height: 1.6; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 56px; }
+  .lang { display: flex; justify-content: flex-end; gap: 6px; margin-bottom: 20px; }
+  .lang button { background: transparent; color: var(--muted); border: 1px solid var(--line); border-radius: 8px; padding: 4px 12px; font: inherit; font-size: .9em; cursor: pointer; }
+  .lang button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .hero { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+  .hero img { width: 140px; height: 140px; border-radius: 30px; box-shadow: 0 8px 30px rgba(240, 138, 36, .25); display: block; }
+  h1 { font-size: 2em; margin: 0 0 4px; line-height: 1.2; }
+  .by { color: var(--muted); margin: 0 0 14px; }
+  .btns { display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 10px 18px; border-radius: 10px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; }
+  .btn.soon { background: transparent; border: 1px dashed var(--line); color: var(--muted); font-weight: 500; }
+  .btn.alt { background: transparent; border: 1px solid var(--line); color: var(--text); }
+  .title { margin: 40px 0 0; font-size: 1.6em; }
+  .updated { color: var(--muted); margin: 2px 0 0; font-size: .95em; }
+  h2 { font-size: 1.15em; margin: 30px 0 8px; color: var(--accent); }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 6px 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin-top: 12px; }
+  a { color: #ffb066; }
+  footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9em; }
+  html[lang="en"] [data-lang="tr"], html[lang="tr"] [data-lang="en"] { display: none !important; }
+</style>
+<script>
+  // Turkish browsers see Turkish first; everyone else sees English. The buttons switch it.
+  (function () {
+    var l = "en";
+    try { l = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().indexOf("tr") === 0 ? "tr" : "en"); } catch (e) {}
+    document.documentElement.lang = l;
+  })();
+  function setLang(l) {
+    document.documentElement.lang = l;
+    try { localStorage.setItem("lang", l); } catch (e) {}
+    document.querySelectorAll(".lang button").forEach(function (b) { b.classList.toggle("on", b.dataset.l === l); });
+  }
+  document.addEventListener("DOMContentLoaded", function () { setLang(document.documentElement.lang); });
+</script>
+</head>
+<body>
+<main>
+  <div class="lang">
+    <button type="button" data-l="en" onclick="setLang('en')">English</button>
+    <button type="button" data-l="tr" onclick="setLang('tr')">Türkçe</button>
+  </div>
+
+  <div class="hero">
+    <a href="https://fizzlegames.github.io/"><img src="../../img/homestead.jpg" alt="Homestead Siege"></a>
+    <div>
+      <h1>Homestead Siege</h1>
+      <p class="by" data-lang="en">by Fizzle Games · Android</p>
+      <p class="by" data-lang="tr">Fizzle Games · Android</p>
+      <div class="btns">
+        <span class="btn soon"><span data-lang="en">Google Play – coming soon</span><span data-lang="tr">Google Play – çok yakında</span></span>
+        <span class="btn soon"><span data-lang="en">App Store – coming soon</span><span data-lang="tr">App Store – çok yakında</span></span>
+        <a class="btn alt" href="https://fizzlegames.github.io/"><span data-lang="en">More games</span><span data-lang="tr">Diğer oyunlar</span></a>
+      </div>
+    </div>
+  </div>
+
+  <section data-lang="en">
+    <h1 class="title">Privacy Policy</h1>
+    <p class="updated">Last updated: December 6, 2026</p>
+    <p>This policy describes how "Homestead Siege" ("the app"), published by Fizzle Games, handles information.</p>
+
+    <h2>Information we collect</h2>
+    <p>We do not ask you to create an account and we do not collect your name, email or precise location. Game progress (levels, gold, stone, upgrades, settings) is stored locally on your device.</p>
+
+    <h2>Third-party services</h2>
+    <p>The app uses third-party services that may collect and process certain data:</p>
+    <div class="card">
+      <ul>
+        <li><strong>Google AdMob (advertising):</strong> may collect the Android Advertising ID, device information and IP address to show and measure ads.</li>
+        <li><strong>Google User Messaging Platform (consent):</strong> where required (for example in the EEA and UK), asks for your consent to personalized ads and stores your choice on the device.</li>
+        <li><strong>Firebase Analytics (usage statistics):</strong> collects anonymous usage data such as levels played, app version, device model and approximate country, to help us improve game balance.</li>
+        <li><strong>Firebase Cloud Messaging (notifications):</strong> uses a device/installation identifier to deliver push notifications.</li>
+        <li><strong>Firebase Remote Config:</strong> may be used to adjust game settings without an app update; it uses an installation identifier.</li>
+        <li><strong>Google Play Billing / Unity IAP (in-app purchases):</strong> purchases are processed by Google Play. We do not receive or store your payment details.</li>
+        <li><strong>Google Play Games Services (leaderboards):</strong> if you sign in, your Play Games profile name and score are used for leaderboards.</li>
+      </ul>
+    </div>
+    <p>These services have their own privacy policies:
+      <a href="https://policies.google.com/privacy">Google</a> ·
+      <a href="https://firebase.google.com/support/privacy">Firebase</a> ·
+      <a href="https://unity.com/legal/privacy-policy">Unity</a></p>
+
+    <h2>Advertising and consent</h2>
+    <p>The app shows ads, including optional rewarded ads. You can change your ad consent at any time from the in-game Settings ("Ad Privacy"), and reset or opt out of ad personalization in your Android settings (Settings &gt; Google &gt; Ads).</p>
+
+    <h2>Children</h2>
+    <p>The app is not directed to children under 13 and we do not knowingly collect their personal information.</p>
+
+    <h2>Data deletion</h2>
+    <p>We do not keep personal data on our own servers. You can remove locally stored data by uninstalling the app. Analytics data is kept by Google according to its retention settings. For any request, contact us.</p>
+
+    <h2>Changes</h2>
+    <p>We may update this policy; the latest version will be posted on this page.</p>
+
+    <h2>Contact</h2>
+    <p>Fizzle Games – <a href="mailto:fizzllegames@gmail.com">fizzllegames@gmail.com</a></p>
+  </section>
+
+  <section data-lang="tr">
+    <h1 class="title">Gizlilik Politikası</h1>
+    <p class="updated">Son güncelleme: 6 Aralık 2026</p>
+    <p>Bu politika, Fizzle Games tarafından yayınlanan "Homestead Siege" ("uygulama") oyununun bilgileri nasıl işlediğini açıklar.</p>
+
+    <h2>Topladığımız bilgiler</h2>
+    <p>Hesap oluşturmanızı istemiyoruz; adınızı, e-posta adresinizi veya kesin konumunuzu toplamıyoruz. Oyun ilerlemeniz (seviyeler, altın, taş, yükseltmeler, ayarlar) cihazınızda saklanır.</p>
+
+    <h2>Üçüncü taraf hizmetler</h2>
+    <p>Uygulama, bazı verileri toplayıp işleyebilen üçüncü taraf hizmetler kullanır:</p>
+    <div class="card">
+      <ul>
+        <li><strong>Google AdMob (reklam):</strong> reklamları göstermek ve ölçmek için Android Reklam Kimliğini, cihaz bilgilerini ve IP adresini toplayabilir.</li>
+        <li><strong>Google Kullanıcı Mesajlaşma Platformu (izin):</strong> gerekli olduğu yerlerde (ör. AB ve Birleşik Krallık) kişiselleştirilmiş reklam için izninizi ister ve seçiminizi cihazda saklar.</li>
+        <li><strong>Firebase Analytics (kullanım istatistikleri):</strong> oyun dengesini geliştirmek için oynanan seviyeler, uygulama sürümü, cihaz modeli ve yaklaşık ülke gibi anonim kullanım verileri toplar.</li>
+        <li><strong>Firebase Cloud Messaging (bildirimler):</strong> anlık bildirim göndermek için bir cihaz/kurulum kimliği kullanır.</li>
+        <li><strong>Firebase Remote Config:</strong> oyun ayarlarını güncelleme gerektirmeden değiştirmek için kullanılabilir; bir kurulum kimliği kullanır.</li>
+        <li><strong>Google Play Faturalandırma / Unity IAP (uygulama içi satın alma):</strong> satın almalar Google Play tarafından işlenir. Ödeme bilgilerinizi almıyor ve saklamıyoruz.</li>
+        <li><strong>Google Play Games Hizmetleri (skor tablosu):</strong> giriş yaparsanız Play Games profil adınız ve skorunuz skor tablosunda kullanılır.</li>
+      </ul>
+    </div>
+    <p>Bu hizmetlerin kendi gizlilik politikaları vardır:
+      <a href="https://policies.google.com/privacy">Google</a> ·
+      <a href="https://firebase.google.com/support/privacy">Firebase</a> ·
+      <a href="https://unity.com/legal/privacy-policy">Unity</a></p>
+
+    <h2>Reklamlar ve izin</h2>
+    <p>Uygulama, isteğe bağlı ödüllü reklamlar dahil reklam gösterir. Reklam izninizi istediğiniz zaman oyun içi Ayarlar'dan ("Reklam Gizliliği") değiştirebilir, reklam kişiselleştirmesini Android ayarlarından sıfırlayabilir veya kapatabilirsiniz (Ayarlar &gt; Google &gt; Reklamlar).</p>
+
+    <h2>Çocuklar</h2>
+    <p>Uygulama 13 yaş altındaki çocuklara yönelik değildir ve bilerek onların kişisel bilgilerini toplamayız.</p>
+
+    <h2>Verilerin silinmesi</h2>
+    <p>Kendi sunucularımızda kişisel veri tutmuyoruz. Cihazınızda saklanan verileri uygulamayı silerek kaldırabilirsiniz. Analiz verileri Google tarafından kendi saklama ayarlarına göre tutulur. Her türlü talep için bize ulaşın.</p>
+
+    <h2>Değişiklikler</h2>
+    <p>Bu politikayı güncelleyebiliriz; en güncel hâli bu sayfada yayınlanır.</p>
+
+    <h2>İletişim</h2>
+    <p>Fizzle Games – <a href="mailto:fizzllegames@gmail.com">fizzllegames@gmail.com</a></p>
+  </section>
+
+  <section data-lang="en">
+    <h1 class="title">About the game</h1>
+    <p>Homestead Siege is an action defense game: monsters are coming for your home, and you are its last defender. Fight through 100 levels across the ages, from the Stone Age to the Modern Age.</p>
+    <div class="card">
+      <ul>
+        <li><strong>100 levels</strong> with hordes and mighty bosses</li>
+        <li><strong>Towers and traps</strong> you build around your home</li>
+        <li><strong>Walls</strong> to strengthen and repair</li>
+        <li><strong>Upgrades</strong> for your hero, your home and your buildings</li>
+      </ul>
+    </div>
+    <h2>How to play</h2>
+    <ul>
+      <li>Move with the on-screen joystick. Your hero attacks nearby enemies automatically.</li>
+      <li>Collect stone and build towers and traps to protect your home.</li>
+      <li>Spend gold between levels on repairs and upgrades.</li>
+    </ul>
+  </section>
+
+  <section data-lang="tr">
+    <h1 class="title">Oyun hakkında</h1>
+    <p>Homestead Siege bir aksiyon savunma oyunu: canavarlar evine geliyor ve onu savunacak son kişi sensin. İlk Çağ'dan Modern Çağ'a kadar 100 seviye boyunca savaş.</p>
+    <div class="card">
+      <ul>
+        <li>Sürüler ve güçlü patronlarla <strong>100 seviye</strong></li>
+        <li>Evinin çevresine kurduğun <strong>kuleler ve tuzaklar</strong></li>
+        <li>Güçlendirip onarabileceğin <strong>surlar</strong></li>
+        <li>Kahramanın, evin ve yapıların için <strong>yükseltmeler</strong></li>
+      </ul>
+    </div>
+    <h2>Nasıl oynanır</h2>
+    <ul>
+      <li>Ekrandaki joystick ile hareket et. Kahramanın yakındaki düşmanlara kendiliğinden saldırır.</li>
+      <li>Taş topla, evini korumak için kule ve tuzak kur.</li>
+      <li>Seviyeler arasında altınını onarım ve yükseltmelere harca.</li>
+    </ul>
+  </section>
+
+  <footer>© 2026 Fizzle Games ·
+    <a href="https://fizzlegames.github.io/"><span data-lang="en">More games</span><span data-lang="tr">Diğer oyunlar</span></a>
+  </footer>
+</main>
+</body>
+</html>
