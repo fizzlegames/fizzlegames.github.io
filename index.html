@@ -38,6 +38,7 @@
   .promo span.sub { color: var(--muted); font-size: .92em; }
   .promo .ctas { margin-left: auto; flex: none; display: flex; flex-direction: column; gap: 8px; }
   .promo .cta { padding: 10px 18px; border-radius: 10px; background: linear-gradient(180deg, #ffd65a, #f0a21a); color: #2a1600; font-weight: 700; text-decoration: none; white-space: nowrap; text-align: center; }
+  .promo .cta.alt { background: transparent; border: 1px solid #f0a21a; color: #ffd65a; padding: 7px 18px; font-size: .92em; }
   @media (max-width: 520px) { .game { flex-direction: column; } .promo { flex-wrap: wrap; } .promo .ctas { margin-left: 0; width: 100%; } .promo .cta { width: 100%; box-sizing: border-box; } }
   html[lang="en"] [data-lang="tr"], html[lang="tr"] [data-lang="en"] { display: none !important; }
 </style>
@@ -81,12 +82,14 @@
     <div>
       <b data-lang="en">War Survivor Last Stand – Out now!</b>
       <b data-lang="tr">War Survivor Last Stand – Çıktı!</b>
-      <span class="sub" data-lang="en">Free on Google Play and the App Store. Everyone who pre-registered gets 3,000 Gold.</span>
-      <span class="sub" data-lang="tr">Google Play ve App Store'da ücretsiz. Ön kayıt yaptıran herkese 3.000 Altın hediye.</span>
+      <span class="sub" data-lang="en">Free on Google Play, the App Store and PC (Mac coming soon). Everyone who pre-registered gets 3,000 Gold.</span>
+      <span class="sub" data-lang="tr">Google Play, App Store ve PC'de ücretsiz (Mac yakında). Ön kayıt yaptıran herkese 3.000 Altın hediye.</span>
     </div>
     <div class="ctas">
       <a class="cta" href="https://play.google.com/store/apps/details?id=com.fizzlegames.laststandwarsurvivor"><span data-lang="en">Google Play – Play free</span><span data-lang="tr">Google Play – Ücretsiz Oyna</span></a>
       <a class="cta" href="https://apps.apple.com/app/id6830834082"><span data-lang="en">App Store – Play free</span><span data-lang="tr">App Store – Ücretsiz Oyna</span></a>
+      <span class="cta alt" style="opacity:.6;cursor:default"><span data-lang="en">Mac – coming soon</span><span data-lang="tr">Mac – yakında</span></span>
+      <a class="cta alt" href="https://play.google.com/store/apps/details?id=com.fizzlegames.laststandwarsurvivor"><span data-lang="en">Play on PC (Google Play Games)</span><span data-lang="tr">PC'de Oyna (Google Play Games)</span></a>
     </div>
   </div>
 
@@ -129,6 +132,8 @@
         <div class="links">
           <a class="store" href="https://apps.apple.com/app/id6830834082">App Store</a>
           <a class="store" href="https://play.google.com/store/apps/details?id=com.fizzlegames.laststandwarsurvivor">Google Play</a>
+          <span class="soon" data-lang="en">Mac – coming soon</span><span class="soon" data-lang="tr">Mac – yakında</span>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.fizzlegames.laststandwarsurvivor"><span data-lang="en">PC – Google Play Games</span><span data-lang="tr">PC – Google Play Games</span></a>
           <a href="war-survivor-last-stand/privacy/"><span data-lang="en">Privacy Policy</span><span data-lang="tr">Gizlilik Politikası</span></a>
         </div>
       </div>
