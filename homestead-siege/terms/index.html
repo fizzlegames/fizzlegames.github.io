@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service – Homestead Siege</title>
+<meta name="description" content="Terms of Service for Homestead Siege by Fizzle Games.">
+<link rel="icon" type="image/jpeg" href="../../img/homestead.jpg">
+<link rel="apple-touch-icon" href="../../img/homestead.jpg">
+<style>
+  :root { --bg: #14100c; --card: #1f1913; --text: #f3ece2; --muted: #b3a593; --accent: #f08a24; --line: #3a2f24; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; line-height: 1.6; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 56px; }
+  .lang { display: flex; justify-content: flex-end; gap: 6px; margin-bottom: 20px; }
+  .lang button { background: transparent; color: var(--muted); border: 1px solid var(--line); border-radius: 8px; padding: 4px 12px; font: inherit; font-size: .9em; cursor: pointer; }
+  .lang button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .hero { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+  .hero img { width: 140px; height: 140px; border-radius: 30px; box-shadow: 0 8px 30px rgba(240, 138, 36, .25); display: block; }
+  h1 { font-size: 2em; margin: 0 0 4px; line-height: 1.2; }
+  .by { color: var(--muted); margin: 0 0 14px; }
+  .btns { display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 10px 18px; border-radius: 10px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; }
+  .btn.soon { background: transparent; border: 1px dashed var(--line); color: var(--muted); font-weight: 500; }
+  .btn.alt { background: transparent; border: 1px solid var(--line); color: var(--text); }
+  .title { margin: 40px 0 0; font-size: 1.6em; }
+  .updated { color: var(--muted); margin: 2px 0 0; font-size: .95em; }
+  h2 { font-size: 1.15em; margin: 30px 0 8px; color: var(--accent); }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 6px 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin-top: 12px; }
+  a { color: #ffb066; }
+  footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9em; }
+  html[lang="en"] [data-lang="tr"], html[lang="tr"] [data-lang="en"] { display: none !important; }
+</style>
+<script>
+  // Turkish browsers see Turkish first; everyone else sees English. The buttons switch it.
+  (function () {
+    var l = "en";
+    try { l = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().indexOf("tr") === 0 ? "tr" : "en"); } catch (e) {}
+    document.documentElement.lang = l;
+  })();
+  function setLang(l) {
+    document.documentElement.lang = l;
+    try { localStorage.setItem("lang", l); } catch (e) {}
+    document.querySelectorAll(".lang button").forEach(function (b) { b.classList.toggle("on", b.dataset.l === l); });
+  }
+  document.addEventListener("DOMContentLoaded", function () { setLang(document.documentElement.lang); });
+</script>
+</head>
+<body>
+<main>
+  <div class="lang">
+    <button type="button" data-l="en" onclick="setLang('en')">English</button>
+    <button type="button" data-l="tr" onclick="setLang('tr')">Türkçe</button>
+  </div>
+
+  <div class="hero">
+    <a href="https://fizzlegames.github.io/"><img src="../../img/homestead.jpg" alt="Homestead Siege"></a>
+    <div>
+      <h1>Homestead Siege</h1>
+      <p class="by" data-lang="en">by Fizzle Games · Android</p>
+      <p class="by" data-lang="tr">Fizzle Games · Android</p>
+      <div class="btns">
+        <span class="btn soon"><span data-lang="en">Google Play – coming soon</span><span data-lang="tr">Google Play – çok yakında</span></span>
+        <span class="btn soon"><span data-lang="en">App Store – coming soon</span><span data-lang="tr">App Store – çok yakında</span></span>
+        <a class="btn alt" href="https://fizzlegames.github.io/"><span data-lang="en">More games</span><span data-lang="tr">Diğer oyunlar</span></a>
+      </div>
+    </div>
+  </div>
+
+  <section data-lang="en">
+    <h1 class="title">Terms of Service</h1>
+    <p class="updated">Last updated: December 9, 2026</p>
+    <p>These terms apply to "Homestead Siege" ("the game"), published by Fizzle Games. By downloading or playing the game you agree to them. If you do not agree, please do not use the game.</p>
+
+    <h2>License</h2>
+    <p>We give you a personal, non-exclusive, non-transferable license to install and play the game on your own devices for non-commercial purposes. You may not copy, modify, resell or reverse-engineer the game.</p>
+
+    <h2>Virtual items and purchases</h2>
+    <div class="card">
+      <ul>
+        <li>Gold, stone, upgrades and other in-game items are licensed for use in the game only. They have no real-world value and cannot be exchanged for money or transferred.</li>
+        <li>Optional in-app purchases (such as gold packs, the starter pack and the remove-ads pack) are processed by Google Play and are subject to Google Play's refund policies.</li>
+        <li>The remove-ads pack removes forced ads. Optional rewarded ads that you choose to watch may still be offered.</li>
+      </ul>
+    </div>
+
+    <h2>Advertising</h2>
+    <p>The game shows ads, including optional rewarded ads that give in-game rewards. Ads are provided by third parties (Google AdMob). We are not responsible for the content of third-party ads or websites.</p>
+
+    <h2>Game data</h2>
+    <p>Game progress is stored on your device. Uninstalling the game or clearing its data may permanently remove your progress, and we cannot restore it.</p>
+
+    <h2>Fair play</h2>
+    <p>Do not use cheats, hacks, bots or modified versions of the game. We may update the game, change features, content or balance, or stop offering it at any time.</p>
+
+    <h2>Disclaimer</h2>
+    <p>The game is provided "as is", without warranties of any kind. To the extent permitted by law, Fizzle Games is not liable for any indirect or incidental damages arising from the use of the game. Nothing in these terms limits rights you have under consumer protection laws.</p>
+
+    <h2>Privacy</h2>
+    <p>How we handle data is described in our <a href="../privacy/">Privacy Policy</a>.</p>
+
+    <h2>Changes</h2>
+    <p>We may update these terms; the latest version will be posted on this page.</p>
+
+    <h2>Contact</h2>
+    <p>Fizzle Games – <a href="mailto:fizzllegames@gmail.com">fizzllegames@gmail.com</a></p>
+  </section>
+
+  <section data-lang="tr">
+    <h1 class="title">Hizmet Şartları</h1>
+    <p class="updated">Son güncelleme: 9 Aralık 2026</p>
+    <p>Bu şartlar, Fizzle Games tarafından yayınlanan "Homestead Siege" ("oyun") için geçerlidir. Oyunu indirerek veya oynayarak bu şartları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen oyunu kullanmayın.</p>
+
+    <h2>Lisans</h2>
+    <p>Size oyunu kendi cihazlarınıza kurup ticari olmayan amaçlarla oynamanız için kişisel, münhasır olmayan ve devredilemez bir lisans veriyoruz. Oyunu kopyalayamaz, değiştiremez, yeniden satamaz veya tersine mühendislik uygulayamazsınız.</p>
+
+    <h2>Sanal öğeler ve satın almalar</h2>
+    <div class="card">
+      <ul>
+        <li>Altın, taş, yükseltmeler ve diğer oyun içi öğeler yalnızca oyunda kullanılmak üzere lisanslanır. Gerçek dünyada değerleri yoktur; paraya çevrilemez ve devredilemez.</li>
+        <li>İsteğe bağlı uygulama içi satın almalar (altın paketleri, başlangıç paketi ve reklamsız paket gibi) Google Play tarafından işlenir ve Google Play'in iade politikalarına tabidir.</li>
+        <li>Reklamsız paket zorunlu reklamları kaldırır. Kendi isteğinizle izlediğiniz ödüllü reklamlar sunulmaya devam edebilir.</li>
+      </ul>
+    </div>
+
+    <h2>Reklamlar</h2>
+    <p>Oyun, oyun içi ödül veren isteğe bağlı ödüllü reklamlar dahil reklam gösterir. Reklamlar üçüncü taraflarca (Google AdMob) sağlanır. Üçüncü taraf reklamların veya web sitelerinin içeriğinden sorumlu değiliz.</p>
+
+    <h2>Oyun verileri</h2>
+    <p>Oyun ilerlemeniz cihazınızda saklanır. Oyunu silmek veya verilerini temizlemek ilerlemenizi kalıcı olarak kaldırabilir ve bunu geri getiremeyiz.</p>
+
+    <h2>Adil oyun</h2>
+    <p>Hile, hack, bot veya oyunun değiştirilmiş sürümlerini kullanmayın. Oyunu güncelleyebilir; özelliklerini, içeriğini veya dengesini değiştirebilir ya da sunmayı istediğimiz zaman bırakabiliriz.</p>
+
+    <h2>Sorumluluk reddi</h2>
+    <p>Oyun herhangi bir garanti olmaksızın "olduğu gibi" sunulur. Yasaların izin verdiği ölçüde Fizzle Games, oyunun kullanımından doğan dolaylı veya arızi zararlardan sorumlu değildir. Bu şartlardaki hiçbir hüküm tüketici koruma yasalarından doğan haklarınızı kısıtlamaz.</p>
+
+    <h2>Gizlilik</h2>
+    <p>Verileri nasıl işlediğimiz <a href="../privacy/">Gizlilik Politikamızda</a> açıklanmıştır.</p>
+
+    <h2>Değişiklikler</h2>
+    <p>Bu şartları güncelleyebiliriz; en güncel hâli bu sayfada yayınlanır.</p>
+
+    <h2>İletişim</h2>
+    <p>Fizzle Games – <a href="mailto:fizzllegames@gmail.com">fizzllegames@gmail.com</a></p>
+  </section>
+
+  <footer>© 2026 Fizzle Games ·
+    <a href="../privacy/"><span data-lang="en">Privacy Policy</span><span data-lang="tr">Gizlilik Politikası</span></a> ·
+    <a href="https://fizzlegames.github.io/"><span data-lang="en">More games</span><span data-lang="tr">Diğer oyunlar</span></a>
+  </footer>
+</main>
+</body>
+</html>
