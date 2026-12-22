@@ -21,6 +21,7 @@
   .by { color: var(--muted); margin: 0 0 14px; }
   .btns { display: flex; gap: 10px; flex-wrap: wrap; }
   .btn { display: inline-block; padding: 10px 18px; border-radius: 10px; background: var(--accent); color: #1a1205; text-decoration: none; font-weight: 600; }
+  .btn.soon { background: transparent; border: 1px dashed var(--line); color: var(--muted); font-weight: 500; }
   .btn.alt { background: transparent; border: 1px solid var(--line); color: var(--text); }
   .title { margin: 40px 0 0; font-size: 1.6em; }
   .updated { color: var(--muted); margin: 2px 0 0; font-size: .95em; }
@@ -61,7 +62,7 @@
       <p class="by" data-lang="en">by Fizzle Games · iPhone, iPad &amp; Android</p>
       <p class="by" data-lang="tr">Fizzle Games · iPhone, iPad ve Android</p>
       <div class="btns">
-        <a class="btn" href="https://apps.apple.com/app/id6809781155">App Store</a>
+        <span class="btn soon"><span data-lang="en">App Store – coming soon</span><span data-lang="tr">App Store – çok yakında</span></span>
         <a class="btn" href="https://play.google.com/store/apps/details?id=com.fizzlegames.embersurvivors">Google Play</a>
         <a class="btn alt" href="https://fizzlegames.github.io/"><span data-lang="en">More games</span><span data-lang="tr">Diğer oyunlar</span></a>
       </div>
