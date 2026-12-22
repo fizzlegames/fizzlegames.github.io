@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Last Vassal</title>
+<meta name="description" content="Privacy Policy for Last Vassal by Fizzle Games.">
+<link rel="icon" type="image/jpeg" href="../../img/last-vassal.jpg">
+<link rel="apple-touch-icon" href="../../img/last-vassal.jpg">
+<style>
+  :root { --bg: #14100c; --card: #1f1913; --text: #f3ece2; --muted: #b3a593; --accent: #f08a24; --line: #3a2f24; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; line-height: 1.6; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 56px; }
+  .lang { display: flex; justify-content: flex-end; gap: 6px; margin-bottom: 20px; }
+  .lang button { background: transparent; color: var(--muted); border: 1px solid var(--line); border-radius: 8px; padding: 4px 12px; font: inherit; font-size: .9em; cursor: pointer; }
+  .lang button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .hero { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+  .hero img { width: 140px; height: 140px; border-radius: 30px; box-shadow: 0 8px 30px rgba(240, 138, 36, .25); display: block; }
+  h1 { font-size: 2em; margin: 0 0 4px; line-height: 1.2; }
+  .by { color: var(--muted); margin: 0 0 14px; }
+  .btns { display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 10px 18px; border-radius: 10px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; }
+  .btn.soon { background: transparent; border: 1px dashed var(--line); color: var(--muted); font-weight: 500; }
+  .btn.alt { background: transparent; border: 1px solid var(--line); color: var(--text); }
+  .title { margin: 40px 0 0; font-size: 1.6em; }
+  .updated { color: var(--muted); margin: 2px 0 0; font-size: .95em; }
+  h2 { font-size: 1.15em; margin: 30px 0 8px; color: var(--accent); }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 6px 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin-top: 12px; }
+  a { color: #ffb066; }
+  footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9em; }
+  html[lang="en"] [data-lang="tr"], html[lang="tr"] [data-lang="en"] { display: none !important; }
+</style>
+<script>
+  // Turkish browsers see Turkish first; everyone else sees English. The buttons switch it.
+  (function () {
+    var l = "en";
+    try { l = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().indexOf("tr") === 0 ? "tr" : "en"); } catch (e) {}
+    document.documentElement.lang = l;
+  })();
+  function setLang(l) {
+    document.documentElement.lang = l;
+    try { localStorage.setItem("lang", l); } catch (e) {}
+    document.querySelectorAll(".lang button").forEach(function (b) { b.classList.toggle("on", b.dataset.l === l); });
+  }
+  document.addEventListener("DOMContentLoaded", function () { setLang(document.documentElement.lang); });
+</script>
+</head>
+<body>
+<main>
+  <div class="lang">
+    <button type="button" data-l="en" onclick="setLang('en')">English</button>
+    <button type="button" data-l="tr" onclick="setLang('tr')">Türkçe</button>
+  </div>
+
+  <div class="hero">
+    <a href="https://fizzlegames.github.io/"><img src="../../img/last-vassal.jpg" alt="Last Vassal"></a>
+    <div>
+      <h1>Last Vassal</h1>
+      <p class="by" data-lang="en">by Fizzle Games · Android</p>
+      <p class="by" data-lang="tr">Fizzle Games · Android</p>
+      <div class="btns">
+        <span class="btn soon"><span data-lang="en">Google Play – coming soon</span><span data-lang="tr">Google Play – çok yakında</span></span>
+        <span class="btn soon"><span data-lang="en">App Store – coming soon</span><span data-lang="tr">App Store – çok yakında</span></span>
+        <a class="btn alt" href="https://fizzlegames.github.io/"><span data-lang="en">More games</span><span data-lang="tr">Diğer oyunlar</span></a>
+      </div>
+    </div>
+  </div>
+
+  <section data-lang="en">
+    <h1 class="title">Privacy Policy</h1>
+    <p class="updated">Last updated: December 22, 2026</p>
+    <p>This policy describes how "Last Vassal" ("the app"), published by Fizzle Games, handles information.</p>
+
+    <h2>Information we collect</h2>
+    <p>We do not ask you to create an account and we do not collect your name, email or precise location. Game progress (buildings, resources, army, settings) is stored locally on your device.</p>
+
+    <h2>Third-party services</h2>
+    <p>The app uses third-party services that may collect and process certain data:</p>
+    <div class="card">
+      <ul>
+        <li><strong>Google AdMob (advertising):</strong> may collect the Android Advertising ID, device information, IP address (approximate location), ad interactions and diagnostic data to show and measure ads and to prevent fraud.</li>
+        <li><strong>Google User Messaging Platform (consent):</strong> where required (for example in the EEA and UK), asks for your consent to personalized ads and stores your choice on the device.</li>
+      </ul>
+    </div>
+    <p>These services have their own privacy policies:
+      <a href="https://policies.google.com/privacy">Google</a> ·
+            <a href="https://unity.com/legal/privacy-policy">Unity</a></p>
+
+    <h2>Advertising and consent</h2>
+    <p>The app only shows optional rewarded ads: an ad plays only if you choose to watch it for an in-game reward. You can change your ad consent at any time from the in-game Settings ("Ad Privacy"), and reset or opt out of ad personalization in your Android settings (Settings &gt; Google &gt; Ads).</p>
+
+    <h2>Children</h2>
+    <p>The app is not directed to children under 13 and we do not knowingly collect their personal information.</p>
+
+    <h2>Data deletion</h2>
+    <p>We do not keep personal data on our own servers. You can remove locally stored data by uninstalling the app. Data collected by Google AdMob is kept by Google according to its own policies. For any request, contact us.</p>
+
+    <h2>Changes</h2>
+    <p>We may update this policy; the latest version will be posted on this page.</p>
+
+    <h2>Contact</h2>
+    <p>Fizzle Games – <a href="mailto:fizzllegames@gmail.com">fizzllegames@gmail.com</a></p>
+  </section>
+
+  <section data-lang="tr">
+    <h1 class="title">Gizlilik Politikası</h1>
+    <p class="updated">Son güncelleme: 22 Aralık 2026</p>
+    <p>Bu politika, Fizzle Games tarafından yayınlanan "Last Vassal" ("uygulama") oyununun bilgileri nasıl işlediğini açıklar.</p>
+
+    <h2>Topladığımız bilgiler</h2>
+    <p>Hesap oluşturmanızı istemiyoruz; adınızı, e-posta adresinizi veya kesin konumunuzu toplamıyoruz. Oyun ilerlemeniz (binalar, kaynaklar, ordu, ayarlar) cihazınızda saklanır.</p>
+
+    <h2>Üçüncü taraf hizmetler</h2>
+    <p>Uygulama, bazı verileri toplayıp işleyebilen üçüncü taraf hizmetler kullanır:</p>
+    <div class="card">
+      <ul>
+        <li><strong>Google AdMob (reklam):</strong> reklamları göstermek, ölçmek ve sahtekârlığı önlemek için Android Reklam Kimliğini, cihaz bilgilerini, IP adresini (yaklaşık konum), reklam etkileşimlerini ve teşhis verilerini toplayabilir.</li>
+        <li><strong>Google Kullanıcı Mesajlaşma Platformu (izin):</strong> gerekli olduğu yerlerde (ör. AB ve Birleşik Krallık) kişiselleştirilmiş reklam için izninizi ister ve seçiminizi cihazda saklar.</li>
+      </ul>
+    </div>
+    <p>Bu hizmetlerin kendi gizlilik politikaları vardır:
+      <a href="https://policies.google.com/privacy">Google</a> ·
+            <a href="https://unity.com/legal/privacy-policy">Unity</a></p>
+
+    <h2>Reklamlar ve izin</h2>
+    <p>Uygulama yalnızca isteğe bağlı ödüllü reklam gösterir: reklam, ancak oyun içi ödül için izlemeyi siz seçerseniz açılır. Reklam izninizi istediğiniz zaman oyun içi Ayarlar'dan ("Reklam Gizliliği") değiştirebilir, reklam kişiselleştirmesini Android ayarlarından sıfırlayabilir veya kapatabilirsiniz (Ayarlar &gt; Google &gt; Reklamlar).</p>
+
+    <h2>Çocuklar</h2>
+    <p>Uygulama 13 yaş altındaki çocuklara yönelik değildir ve bilerek onların kişisel bilgilerini toplamayız.</p>
+
+    <h2>Verilerin silinmesi</h2>
+    <p>Kendi sunucularımızda kişisel veri tutmuyoruz. Cihazınızda saklanan verileri uygulamayı silerek kaldırabilirsiniz. Google AdMob'un topladığı veriler Google tarafından kendi politikalarına göre tutulur. Her türlü talep için bize ulaşın.</p>
+
+    <h2>Değişiklikler</h2>
+    <p>Bu politikayı güncelleyebiliriz; en güncel hâli bu sayfada yayınlanır.</p>
+
+    <h2>İletişim</h2>
+    <p>Fizzle Games – <a href="mailto:fizzllegames@gmail.com">fizzllegames@gmail.com</a></p>
+  </section>
+
+  <section data-lang="en">
+    <h1 class="title">About the game</h1>
+    <p>Last Vassal is a medieval kingdom strategy game. You inherit a ruined village and rebuild it, house by house, until your banner flies over the realm.</p>
+    <div class="card">
+      <ul>
+        <li><strong>Rebuild</strong> your village and grow its economy</li>
+        <li><strong>Train an army</strong> and lead it in tactical battles</li>
+        <li><strong>Conquer</strong> villages, castles and cities on the world map</li>
+        <li><strong>Diplomacy, story and seasons</strong> that shape your reign</li>
+      </ul>
+    </div>
+  </section>
+
+  <section data-lang="tr">
+    <h1 class="title">Oyun hakkında</h1>
+    <p>Last Vassal bir Orta Çağ krallık strateji oyunudur. Harap bir köyü miras alır, sancağın bütün diyarda dalgalanana kadar ev ev yeniden kurarsın.</p>
+    <div class="card">
+      <ul>
+        <li>Köyünü <strong>yeniden kur</strong>, ekonomini büyüt</li>
+        <li><strong>Ordu yetiştir</strong>, taktik savaşlarda yönet</li>
+        <li>Dünya haritasında köyleri, kaleleri ve şehirleri <strong>fethet</strong></li>
+        <li>Hükümdarlığını şekillendiren <strong>diplomasi, hikâye ve mevsimler</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>© 2026 Fizzle Games ·
+    <a href="https://fizzlegames.github.io/"><span data-lang="en">More games</span><span data-lang="tr">Diğer oyunlar</span></a>
+  </footer>
+</main>
+</body>
+</html>
