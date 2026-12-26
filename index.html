@@ -76,11 +76,13 @@
     document.documentElement.lang = l;
     try { localStorage.setItem("lang", l); } catch (e) {}
     document.querySelectorAll(".lang button").forEach(function (b) { b.classList.toggle("on", b.dataset.l === l); });
-    // War Survivor App Store linki: ülkesiz link bilgisayarda ABD (İngilizce) mağazasını açıyor.
+    // App Store linkleri (War Survivor, Homestead Siege): ülkesiz link bilgisayarda ABD (İngilizce) mağazasını açıyor.
     // Türkçe seçiliyken Türkiye mağazası; iPhone/iPad'de App Store zaten hesabın ülkesini kullandığı için ülkesiz link kalır.
     var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-    var ws = (l === "tr" && !ios) ? "https://apps.apple.com/tr/app/id6830834082?l=tr" : "https://apps.apple.com/app/id6830834082";
-    document.querySelectorAll('a[href*="apps.apple.com"][href*="id6830834082"]').forEach(function (a) { a.href = ws; });
+    ["id6830834082", "id6846170431"].forEach(function (id) {
+      var u = (l === "tr" && !ios) ? "https://apps.apple.com/tr/app/" + id + "?l=tr" : "https://apps.apple.com/app/" + id;
+      document.querySelectorAll('a[href*="apps.apple.com"][href*="' + id + '"]').forEach(function (a) { a.href = u; });
+    });
   }
   document.addEventListener("DOMContentLoaded", function () { setLang(document.documentElement.lang); });
 </script>
@@ -102,12 +104,12 @@
       <div class="top2">
         <img class="banner" src="img/homestead-banner.jpg" alt="Homestead Siege" width="1024" height="500">
         <div>
-          <span class="badge wait"><span data-lang="en">Coming very soon</span><span data-lang="tr">Çok yakında</span></span>
+          <span class="badge new"><span data-lang="en">Out now</span><span data-lang="tr">Çıktı</span></span>
           <h2>Homestead Siege</h2>
           <p data-lang="en">Defend your homestead! Fight off monster waves and mighty bosses, build towers and traps, strengthen your walls and conquer 100 levels across the ages.</p><p data-lang="tr">Evini savun! Canavar dalgalarını ve güçlü patronları durdur, kule ve tuzak kur, surlarını güçlendir ve çağlar boyunca 100 seviyeyi fethet.</p>
           <div class="links">
-          <span class="soon"><span data-lang="en">Google Play – coming soon</span><span data-lang="tr">Google Play – yakında</span></span>
-          <span class="soon"><span data-lang="en">App Store – coming soon</span><span data-lang="tr">App Store – yakında</span></span>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.fizzlegames.homesteadsiege">Google Play</a>
+          <a class="store" href="https://apps.apple.com/app/id6846170431">App Store</a>
           <a class="quiet" href="homestead-siege/privacy/"><span data-lang="en">Privacy Policy</span><span data-lang="tr">Gizlilik Politikası</span></a>
           </div>
         </div>
